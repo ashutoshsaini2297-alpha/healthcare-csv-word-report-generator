@@ -1,8 +1,7 @@
-# Status
+# Project status
 
-Prepared as a starter on 2026-12-10.
+**Stage:** Runnable code and test suite committed; execution verification pending.
 
-Project: healthcare-csv-word-report-generator
-Course segment: Supplementary
+Completed: CSV validation, summary calculations, DOCX generation code, synthetic six-row dataset and pytest tests.
 
-Do not describe this repository as fully tested or deployed until the corresponding work has actually been completed.
+Pending: install requirements, run the generator and test suite, inspect the generated report and record the actual result. Dataset is illustrative only.
